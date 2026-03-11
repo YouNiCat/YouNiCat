@@ -8,20 +8,20 @@
 
 ---
 
-## 👋 Привіт, я Vitalii
+## 👋 Hey, I'm Vitalii
 
-Я початківець-розробник з України 🇺🇦, який навчається через реальні проєкти.  
-Замість туторіалів — будую речі які мені цікаві, і так набираюся досвіду.
+I'm a self-taught developer from Ukraine 🇺🇦 who learns by building real things.  
+Instead of tutorials — I build what interests me, and pick up experience along the way.
 
-Зараз зосереджений на **C# / .NET / WPF** і поступово рухаюсь у бік веб-розробки.
+Currently focused on **C# / .NET / WPF** and gradually moving toward web development.
 
 ---
 
-## 🛠️ Мій стек
+## 🛠️ My Stack
 
 <div align="center">
 
-**Знаю та використовую:**
+**Using:**
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
@@ -29,7 +29,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 
-**Вивчаю зараз:**
+**Learning:**
 
 ![ASP.NET](https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -39,39 +39,39 @@
 
 ---
 
-## 🚀 Мої проєкти
+## 🚀 My Projects
 
 ### 🎮 [osu! Mania → Std Converter](https://github.com/YouNiCat/OsuManiaConverter)
-> WPF-застосунок, який конвертує osu! mania карти у формат osu!standard з генерацією патернів
+> A WPF desktop app that converts osu! mania beatmaps to osu!standard format with audio-reactive pattern generation
 
-Це мій найбільший проєкт — тут я розібрався з асинхронністю, UI-патернами та базовою обробкою аудіо.
+This is my biggest project so far — through it I figured out async programming, UI patterns and basic audio processing.
 
-**Що реалізував:**
-- Async завантаження 10 000+ файлів без зависання інтерфейсу
-- Алгоритмічна генерація ігрових патернів (24 типи джампів, 12 стрімів)
-- Кастомний WPF UI у стилі osu! з анімаціями та темною темою
-- Система налаштувань з live-preview
+**What I built:**
+- Async loading of 10 000+ files with no UI freeze
+- Algorithmic game pattern generation (24 jump types, 12 stream types)
+- Custom WPF UI in osu! style with animations and dark theme
+- Settings panel with live-preview
 
 `C#` `WPF` `Async/Await` `XAML` `Algorithm Design`
 
 ---
 
 <!--
-Шаблон для наступних проєктів — просто скопіюй і заповни:
+Template for future projects — just copy and fill in:
 
-### 🔧 [Назва проєкту](посилання)
-> Одне речення що це і навіщо
+### 🔧 [Project Name](link)
+> One sentence describing what it is and why
 
-Що я тут вивчив / реалізував:
-- Пункт 1
-- Пункт 2
+What I learned / built here:
+- Point 1
+- Point 2
 
 `tech1` `tech2`
 
 ---
 -->
 
-## 📈 Прогрес
+## 📈 Progress
 
 <div align="center">
 
@@ -88,33 +88,33 @@
 
 ---
 
-## 📚 Що вивчаю зараз
+## 📚 Currently Learning
 
 ```
 [██████████░░░░░░░░░░]  C# basics → intermediate
 [████████░░░░░░░░░░░░]  WPF / XAML
 [█████░░░░░░░░░░░░░░░]  Git & GitHub workflows
-[███░░░░░░░░░░░░░░░░░]  ASP.NET Core (починаю)
+[███░░░░░░░░░░░░░░░░░]  ASP.NET Core (just starting)
 [██░░░░░░░░░░░░░░░░░░]  SQL / Databases
 ```
 
-**Наступні цілі:**
-- [ ] Написати перший REST API на ASP.NET Core
-- [ ] Додати unit-тести до існуючих проєктів
-- [ ] Зробити веб-версію одного з інструментів
-- [ ] Зробити перший pull request в чужий open source проєкт
+**Goals:**
+- [ ] Build my first REST API with ASP.NET Core
+- [ ] Add unit tests to existing projects
+- [ ] Build a web version of one of my tools
+- [ ] Make my first pull request to someone else's open source project
 
 ---
 
-## 💬 Відкритий до
+## 💬 Open To
 
-- 🤝 Фідбеку на мої проєкти — пишіть, буду радий
-- 🐛 Issue та PR — завжди welcome
-- 💡 Ідей для колаборації на навчальних проєктах
+- 🤝 Feedback on my projects — feel free to reach out
+- 🐛 Issues and PRs — always welcome
+- 💡 Ideas for collaboration on learning projects
 
 ---
 
-## 📫 Зв'язок
+## 📫 Contact
 
 <div align="center">
 
@@ -129,6 +129,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 
-*Кожен проєкт — це нова річ яку я вмію* 🚀
+*Every project is something new I know how to do* 🚀
 
 </div>
